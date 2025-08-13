@@ -23,6 +23,10 @@
 </loadBefore>
 <description>Automatically undrafts pawns after they are finished tending and/or being tended to.
 
-Includes mod options for greater control over when pawns are undrafted.</description>
+Includes mod options to:
+
+- Undraft the patient
+- Keep the doctor drafted if hostiles are near
+- Keep the patient drafted if hostiles are near (only appears if undraft patient is enabled)</description>
 
 </ModMetaData>
